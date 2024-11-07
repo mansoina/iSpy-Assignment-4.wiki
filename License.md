@@ -1,12 +1,19 @@
-# License
+## License
 
-This project is licensed under the **GNU General Public License v3 (GPL v3)**.
+**Selected License**: **GNU General Public License v3.0 (GPL v3)**
 
-The full license text is available in the `LICENSE` file of this repository.
+**License Purpose**:
+- Ensures **iSpy** software and any derived works remain open-source.
+- Protects against unauthorized use of iSpy’s code, encouraging transparency and security in privacy-related software.
 
-### Key Points
-- **Transparency**: The GNU General Public License v3 (GPL v3) ensures that all derivative works remain open-source.
-- **Patent Protection**: This license provides protection from patent-related legal issues.
-- **Community Focused**: Designed to encourage collaboration and community contributions.
+**Permissions**:
+- Users can **copy, distribute, and modify** the software as long as they retain the same license.
+- Supports contributions from the community, enabling collaborative improvements and shared innovations.
 
-By choosing this license, we ensure that all improvements made by third parties are freely available and that the project maintains its open-source nature.
+**Requirements**:
+- Any modified versions of iSpy software must **remain open-source** under GPL v3.
+- Contributors must **disclose source code** and their modifications, ensuring trust and transparency.
+
+**Restrictions**:
+- Prevents closed-source commercialization of iSpy software or any modified versions, reinforcing a community-driven approach.
+- Prohibits patent claims that could restrict iSpy’s open-source offerings, aligning with the company’s commitment to user control and privacy.
