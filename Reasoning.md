@@ -1,9 +1,17 @@
-# Reasoning
+## Reasoning
 
-We chose the **[License Name, e.g., GPL v3 or Apache 2.0]** license for several reasons:
+**Alignment with iSpy’s Mission**:
+- **Transparency** and **open-source** software align with iSpy’s goal to create trustworthy, privacy-focused tools.
+- GPL v3’s copyleft terms mean that any software created from iSpy’s code must also remain open-source, reinforcing the community’s trust in the product’s privacy standards.
 
-- **Transparency and Collaboration**: As a company focused on [e.g., privacy, security, or health solutions], it’s important that our software remains transparent and open for community-driven improvements. This license ensures that any modifications or derivative projects remain open-source, promoting transparency.
+**Community Collaboration**:
+- By requiring any modifications to be shared under the same license, GPL v3 fosters a collaborative environment where privacy-focused innovations can benefit the whole community.
+- The license attracts contributors who are committed to ethical data practices and privacy protections.
 
-- **Patent Protection**: Given the sensitive nature of [our field, e.g., privacy or data security], patent protection is essential to safeguard both users and contributors. [License Name] offers robust protections that align with our commitment to security.
+**Protection from Misuse**:
+- GPL v3 prevents proprietary modifications or patent claims on iSpy’s code, ensuring the company’s software remains free from third-party restrictions.
+- This protection supports iSpy’s mission to give users control over their data without interference from commercial entities.
 
-- **Alignment with Company Goals**: Our mission is to [state the mission briefly, like empower users to control their digital privacy or enhance automotive performance]. This license supports these goals by fostering a community of contributors focused on innovation and user protection.
+**Transparency and User Trust**:
+- By using GPL v3, iSpy signals a strong commitment to **user autonomy** and **digital privacy**, reassuring users that their data is handled with integrity.
+- Any improvements by third parties will also be open to scrutiny, adding an extra layer of accountability to iSpy’s offerings.
