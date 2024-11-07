@@ -2,7 +2,7 @@
 
 This project is licensed under the **GNU General Public License v3 (GPL v3)**.
 
-The full license text is available in the `LICENSE` file of this repository. You can read more about this license here: 
+The full license text is available in the `LICENSE` file of this repository.
 
 ### Key Points
 - **Transparency**: The GNU General Public License v3 (GPL v3) ensures that all derivative works remain open-source.
